@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: batterychain-ai-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DEV_AUTH_MODE
+        value: "false"
+      - key: BLOCKCHAIN_ENABLED
+        value: "false"
+      - key: MODEL_DIRECTORY
+        value: ../machine-learning/models

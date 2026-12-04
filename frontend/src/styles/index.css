@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 33% 98%;
+    --surface: 210 28% 95%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --foreground: 222 47% 11%;
+    --muted: 214 27% 92%;
+    --muted-foreground: 215 16% 42%;
+    --border: 214 22% 86%;
+    --input: 214 22% 86%;
+    --ring: 142 71% 40%;
+    --primary: 142 71% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 199 89% 44%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 214 32% 91%;
+    --accent-foreground: 222 47% 11%;
+    --warning: 38 92% 45%;
+    --warning-foreground: 0 0% 100%;
+    --destructive: 0 84% 55%;
+    --destructive-foreground: 0 0% 100%;
+  }
+
+  .dark {
+    --background: 222 47% 8%;        /* #0B1120 */
+    --surface: 221 39% 11%;          /* #111827 */
+    --card: 220 38% 15%;             /* #172033 */
+    --card-foreground: 210 40% 96%;
+    --foreground: 210 40% 96%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    --border: 217 28% 22%;
+    --input: 217 28% 22%;
+    --ring: 142 71% 45%;
+    --primary: 142 71% 45%;          /* #22C55E */
+    --primary-foreground: 222 47% 8%;
+    --secondary: 199 95% 60%;        /* #38BDF8 */
+    --secondary-foreground: 222 47% 8%;
+    --accent: 217 33% 19%;
+    --accent-foreground: 210 40% 96%;
+    --warning: 38 92% 50%;           /* #F59E0B */
+    --warning-foreground: 222 47% 8%;
+    --destructive: 0 84% 60%;        /* #EF4444 */
+    --destructive-foreground: 0 0% 100%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

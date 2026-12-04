@@ -1,0 +1,28 @@
+{
+  "features": [
+    "avg_voltage_per_cell",
+    "min_voltage_per_cell",
+    "max_voltage_per_cell",
+    "voltage_range_per_cell",
+    "c_rate_mean",
+    "current_std_a",
+    "avg_temperature_c",
+    "max_temperature_c",
+    "temperature_rise_c",
+    "equivalent_full_cycles",
+    "energy_throughput_wh"
+  ],
+  "units": {
+    "avg_voltage_per_cell": "V",
+    "min_voltage_per_cell": "V",
+    "max_voltage_per_cell": "V",
+    "voltage_range_per_cell": "V",
+    "c_rate_mean": "1/h (|I| / rated_capacity_ah)",
+    "current_std_a": "A",
+    "avg_temperature_c": "degC",
+    "max_temperature_c": "degC",
+    "temperature_rise_c": "degC",
+    "equivalent_full_cycles": "cycles",
+    "energy_throughput_wh": "Wh"
+  }
+}

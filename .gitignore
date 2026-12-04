@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Local development databases & generated files
+*.db
+*.sqlite
+*.sqlite3
+backend/generated_reports/
+backend/uploads/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dev-dist/
+frontend/.vite/
+frontend/playwright-report/
+frontend/test-results/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+backend/.env
+backend/.env.local
+firmware/esp32/batterychain_node/secrets.h
+*.pem
+*.key
+kaggle.json
+
+# ML datasets & large cache (keep small trained manifests/models if tracked, or manage explicitly)
+machine-learning/datasets/raw/*
+!machine-learning/datasets/raw/.gitkeep
+machine-learning/datasets/processed/*
+!machine-learning/datasets/processed/.gitkeep
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

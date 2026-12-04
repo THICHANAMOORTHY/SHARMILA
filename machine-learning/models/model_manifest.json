@@ -1,0 +1,102 @@
+{
+  "dataset_name": "patrickfleith/nasa-battery-dataset",
+  "dataset_version": "v2",
+  "training_timestamp": "2026-12-04T15:10:33.441716+00:00",
+  "random_seed": 42,
+  "software_versions": {
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.4.1"
+  },
+  "models": {
+    "anomaly": {
+      "model_name": "BatteryChain Anomaly Detector",
+      "algorithm": "IsolationForest",
+      "model_version": "1.0.0",
+      "artifact_file": "anomaly_model.joblib",
+      "artifact_checksum": "db63ec67f72b08605833a9c3078d8f1d6023c9728b2936a8e3972ada4c3544c2",
+      "feature_names": [
+        "avg_voltage_per_cell",
+        "min_voltage_per_cell",
+        "max_voltage_per_cell",
+        "voltage_range_per_cell",
+        "c_rate_mean",
+        "current_std_a",
+        "avg_temperature_c",
+        "max_temperature_c",
+        "temperature_rise_c",
+        "equivalent_full_cycles",
+        "energy_throughput_wh"
+      ],
+      "limitations": [
+        "NASA discharge dataset lacks ground-truth fault labels; synthetic fault detection rate is a sanity check only, not real-world accuracy.",
+        "Trained on 1S 2.0Ah NASA 18650 laboratory cells; 2S 7.4V pack voltage is divided by series_cell_count for average cell voltage approximation and cannot detect cell imbalance.",
+        "Physical prototype validation requires dedicated field ageing data."
+      ]
+    },
+    "soh": {
+      "model_name": "BatteryChain SOH Estimator",
+      "algorithm": "Ridge",
+      "model_version": "1.0.0",
+      "artifact_file": "soh_model.joblib",
+      "artifact_checksum": "cff8a1eb5b9cd38ceddb13de9aa3ade33b2ef2719c9ded22fde4f91734b73ef8",
+      "feature_names": [
+        "avg_voltage_per_cell",
+        "min_voltage_per_cell",
+        "max_voltage_per_cell",
+        "voltage_range_per_cell",
+        "c_rate_mean",
+        "current_std_a",
+        "avg_temperature_c",
+        "max_temperature_c",
+        "temperature_rise_c",
+        "equivalent_full_cycles",
+        "energy_throughput_wh"
+      ],
+      "limitations": [
+        "Trained on 1S 2.0Ah NASA 18650 laboratory cells; 2S 7.4V pack voltage is divided by series_cell_count for average cell voltage approximation and cannot detect cell imbalance.",
+        "Physical prototype validation requires dedicated field ageing data."
+      ]
+    },
+    "rul": {
+      "model_name": "BatteryChain RUL Predictor",
+      "algorithm": "XGBRegressor",
+      "model_version": "1.0.0",
+      "artifact_file": "rul_model.joblib",
+      "artifact_checksum": "028d13a02e1864046dbd12c9210794e03948973f62297c85bf6482afec999469",
+      "feature_names": [
+        "avg_voltage_per_cell",
+        "min_voltage_per_cell",
+        "max_voltage_per_cell",
+        "voltage_range_per_cell",
+        "c_rate_mean",
+        "current_std_a",
+        "avg_temperature_c",
+        "max_temperature_c",
+        "temperature_rise_c",
+        "equivalent_full_cycles",
+        "energy_throughput_wh"
+      ],
+      "limitations": [
+        "80% rated 2.0Ah capacity (1.60Ah); academic reference only, not universal retirement rule",
+        "Trained on 1S 2.0Ah NASA 18650 laboratory cells; 2S 7.4V pack voltage is divided by series_cell_count for average cell voltage approximation and cannot detect cell imbalance.",
+        "Physical prototype validation requires dedicated field ageing data."
+      ]
+    },
+    "degradation": {
+      "model_name": "BatteryChain Degradation Forecaster",
+      "algorithm": "PolynomialDeg2",
+      "model_version": "1.0.0",
+      "artifact_file": "degradation_model.joblib",
+      "artifact_checksum": "5367938d1b48258d48941a50b497ee423aa7499db4dd365f33df57eebb3bf05d",
+      "feature_names": [
+        "equivalent_full_cycles",
+        "energy_throughput_wh",
+        "avg_temperature_c"
+      ],
+      "limitations": [
+        "Trained on 1S 2.0Ah NASA 18650 laboratory cells; 2S 7.4V pack voltage is divided by series_cell_count for average cell voltage approximation and cannot detect cell imbalance.",
+        "Physical prototype validation requires dedicated field ageing data."
+      ]
+    }
+  }
+}

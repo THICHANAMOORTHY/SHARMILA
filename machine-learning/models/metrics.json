@@ -1,0 +1,83 @@
+{
+  "training_timestamp": "2026-12-04T15:10:33.441716+00:00",
+  "dataset_cycles": 2553,
+  "dataset_batteries": 34,
+  "anomaly": {
+    "unsupervised_normal_inlier_rate": 0.479,
+    "controlled_synthetic_fault_detection_rate": 1.0,
+    "evaluation_limitation": "NASA discharge dataset lacks ground-truth fault labels; synthetic fault detection rate is a sanity check only, not real-world accuracy."
+  },
+  "soh": {
+    "mae": 7.3828,
+    "rmse": 10.223,
+    "r2": 0.3153
+  },
+  "rul": {
+    "mae_cycles": 9.246,
+    "rmse_cycles": 10.878,
+    "r2": 0.7368
+  },
+  "degradation": {
+    "mae": 5.4018,
+    "rmse": 6.8406,
+    "r2": 0.6934
+  },
+  "comparisons": {
+    "anomaly": {
+      "IsolationForest": {
+        "normal_inlier_rate": 0.479,
+        "synthetic_fault_detection_rate": 1.0
+      },
+      "LocalOutlierFactor": {
+        "normal_inlier_rate": 0.479,
+        "synthetic_fault_detection_rate": 1.0
+      }
+    },
+    "soh": {
+      "RandomForestRegressor": {
+        "mae": 8.6743,
+        "rmse": 15.8085,
+        "r2": -0.6373
+      },
+      "GradientBoostingRegressor": {
+        "mae": 7.8485,
+        "rmse": 11.4778,
+        "r2": 0.1369
+      },
+      "Ridge": {
+        "mae": 7.3828,
+        "rmse": 10.223,
+        "r2": 0.3153
+      }
+    },
+    "rul": {
+      "RandomForestRegressor": {
+        "mae_cycles": 9.801,
+        "rmse_cycles": 11.682,
+        "r2": 0.6964
+      },
+      "XGBRegressor": {
+        "mae_cycles": 9.246,
+        "rmse_cycles": 10.878,
+        "r2": 0.7368
+      },
+      "LinearDegradationBaseline": {
+        "mae_cycles": 22.664,
+        "rmse_cycles": 24.402,
+        "r2": -0.3246
+      }
+    },
+    "degradation": {
+      "LinearRegression": {
+        "mae": 8.1965,
+        "rmse": 9.868,
+        "r2": 0.362
+      },
+      "PolynomialDeg2": {
+        "mae": 5.4018,
+        "rmse": 6.8406,
+        "r2": 0.6934
+      }
+    }
+  }
+}

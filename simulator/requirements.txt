@@ -1,0 +1,6 @@
+# BatteryChain AI - Simulator & Historical Replay Dependencies
+httpx>=0.28.0
+numpy>=2.0.0
+pandas>=2.2.0
+python-dotenv>=1.0.1
+pydantic>=2.10.0

@@ -1,0 +1,260 @@
+{
+  "dataset_name": "patrickfleith/nasa-battery-dataset",
+  "source_url": "https://www.kaggle.com/datasets/patrickfleith/nasa-battery-dataset",
+  "attribution": "NASA Ames Prognostics Center of Excellence (PCoE) Battery Dataset via Patrick Fleith (Kaggle)",
+  "local_cache_path": "C:\\Users\\lokes\\.cache\\kagglehub\\datasets\\patrickfleith\\nasa-battery-dataset\\versions\\2",
+  "downloaded_at_utc": "2026-12-04T15:07:29.113550+00:00",
+  "total_files": 7575,
+  "sample_files": [
+    {
+      "relative_path": "cleaned_dataset\\data\\00001.csv",
+      "size_bytes": 36937,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00002.csv",
+      "size_bytes": 9600,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00003.csv",
+      "size_bytes": 125370,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00004.csv",
+      "size_bytes": 9591,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00005.csv",
+      "size_bytes": 32292,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00006.csv",
+      "size_bytes": 131541,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00007.csv",
+      "size_bytes": 31927,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00008.csv",
+      "size_bytes": 124108,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00009.csv",
+      "size_bytes": 31510,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00010.csv",
+      "size_bytes": 123272,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00011.csv",
+      "size_bytes": 31254,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00012.csv",
+      "size_bytes": 122723,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00013.csv",
+      "size_bytes": 30947,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00014.csv",
+      "size_bytes": 9582,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00015.csv",
+      "size_bytes": 122118,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00016.csv",
+      "size_bytes": 9594,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00017.csv",
+      "size_bytes": 30791,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00018.csv",
+      "size_bytes": 9607,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00019.csv",
+      "size_bytes": 119538,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00020.csv",
+      "size_bytes": 9583,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00021.csv",
+      "size_bytes": 30852,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00022.csv",
+      "size_bytes": 120782,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00023.csv",
+      "size_bytes": 30428,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00024.csv",
+      "size_bytes": 123137,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00025.csv",
+      "size_bytes": 30182,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00026.csv",
+      "size_bytes": 119704,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00027.csv",
+      "size_bytes": 29804,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00028.csv",
+      "size_bytes": 119428,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00029.csv",
+      "size_bytes": 29627,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00030.csv",
+      "size_bytes": 9637,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00031.csv",
+      "size_bytes": 119171,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00032.csv",
+      "size_bytes": 9625,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00033.csv",
+      "size_bytes": 29977,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00034.csv",
+      "size_bytes": 9619,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00035.csv",
+      "size_bytes": 118369,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00036.csv",
+      "size_bytes": 9594,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00037.csv",
+      "size_bytes": 30112,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00038.csv",
+      "size_bytes": 127050,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00039.csv",
+      "size_bytes": 29750,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00040.csv",
+      "size_bytes": 117052,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00041.csv",
+      "size_bytes": 29276,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00042.csv",
+      "size_bytes": 116538,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00043.csv",
+      "size_bytes": 29071,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00044.csv",
+      "size_bytes": 116051,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00045.csv",
+      "size_bytes": 28699,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00046.csv",
+      "size_bytes": 9593,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00047.csv",
+      "size_bytes": 115568,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00048.csv",
+      "size_bytes": 9568,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00049.csv",
+      "size_bytes": 28341,
+      "extension": ".csv"
+    },
+    {
+      "relative_path": "cleaned_dataset\\data\\00050.csv",
+      "size_bytes": 123345,
+      "extension": ".csv"
+    }
+  ]
+}
