@@ -58,3 +58,14 @@ machine-learning/datasets/processed/*
 .idea/
 .DS_Store
 Thumbs.db
+
+# Blockchain (Hardhat)
+blockchain/node_modules/
+blockchain/artifacts/
+blockchain/cache/
+blockchain/typechain-types/
+blockchain/dist/
+blockchain/coverage/
+blockchain/ignition/deployments/
+blockchain/.env
+

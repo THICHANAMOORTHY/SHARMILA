@@ -1,0 +1,12 @@
+{
+  "name": "battery-chain-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root workspace scripts forwarding blockchain commands to ./blockchain",
+  "scripts": {
+    "node": "npm --prefix blockchain run node",
+    "compile": "npm --prefix blockchain run compile",
+    "test": "npm --prefix blockchain test",
+    "deploy": "npm --prefix blockchain run deploy"
+  }
+}

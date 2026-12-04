@@ -1,20 +1,39 @@
-# BatteryChain AI — Future Blockchain Integration Module
+# BatteryChain AI — Blockchain Module
 
-> **Status:** Reserved for Future Phase (Phase 11). **Not installed or active in the current build.**
+Hardhat + Solidity smart contract workspace for anchoring EV battery identities, ownership transfers, lifecycle stage transitions, maintenance hashes, AI SOH health assessments, safety events, second-life evaluations, and recycling records on-chain.
 
-## Purpose
-This directory is reserved for future Ethereum/Sepolia smart contract integration that will anchor SHA-256 hashes of critical battery lifecycle events, ownership transfers, maintenance records, second-life assessments, and recycling certificates produced by `LifecycleIntegrityService` (`backend/app/integrity/`).
+## Structure
 
-## Planned Contracts
-- `BatteryRegistry.sol` — On-chain battery identity and manufacturer attestation
-- `OwnershipManager.sol` — Authorized ownership transfer anchoring
-- `LifecycleManager.sol` — Lifecycle stage & event hash verification
-- `AccessControlManager.sol` — Role permissions aligned with BatteryChain AI RBAC
+- `contracts/BatteryLifecycle.sol` — OpenZeppelin `AccessControl`-protected lifecycle contract
+- `ignition/modules/BatteryLifecycle.ts` — Hardhat Ignition deployment module
+- `test/BatteryLifecycle.ts` — TypeScript Mocha/Chai/Ethers unit tests
+- `hardhat.config.ts` — Hardhat `2.19.5` config with `localhost` (`http://127.0.0.1:8545`, `chainId: 31337`) and `solc` `0.8.24` (`solcjs`)
 
-## Current Behaviour
-- `BLOCKCHAIN_ENABLED=false`
-- No Solidity, Hardhat, Web3.py, or Ethers.js dependencies are installed.
-- The backend uses `HashOutboxIntegrityService` to generate deterministic canonical SHA-256 record hashes and stage events in the `integrity_outbox` table.
-- The UI explicitly displays: **"Blockchain verification not enabled."**
+## Quick Start
 
-See [BLOCKCHAIN_INTEGRATION_PLAN.md](../BLOCKCHAIN_INTEGRATION_PLAN.md) for the complete architecture, API contract, synchronization strategy, and security model.
+Install dependencies:
+
+```powershell
+cd blockchain
+npm install
+```
+
+Run local Ethereum node (Terminal 1):
+
+```powershell
+npx hardhat node
+```
+
+Compile, test, and deploy (Terminal 2):
+
+```powershell
+npx hardhat compile
+npx hardhat test
+npx hardhat ignition deploy ignition/modules/BatteryLifecycle.ts --network localhost
+```
+
+*(On Windows PowerShell with script execution restricted, use `npx.cmd` or run `npm.cmd run node` / `compile` / `test` / `deploy` from the workspace root.)*
+
+## FastAPI Backend Connection
+
+See [backend/app/blockchain/connection.py](../backend/app/blockchain/connection.py) (`BlockchainConnection` / `get_blockchain_connection()`), which connects via `web3.py` to `http://127.0.0.1:8545` and automatically loads the compiled ABI and Ignition deployment address for Chain ID `31337`.
